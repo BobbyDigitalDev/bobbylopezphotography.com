@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(gunzip)",
+      "Bash(zcat \"/Users/bobby/.claude/projects/-Users-bobby-Claude-projects-BobbyLopezPhotography/ee2c10ab-b543-4f43-bdff-aebcb7eb3391/tool-results/webfetch-1779597569028-tfaiqv.bin\")"
+    ]
+  }
+}

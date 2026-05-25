@@ -1,0 +1,28 @@
+# Private docs — resume, logo source, audit files
+Docs/
+
+# AI memory and context files — kept local only (repo is public)
+CLAUDE.md
+_context/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Build artifacts (if added later)
+node_modules/
+dist/
+
+# Image originals (export web-optimized versions only)
+*.psd
+*.ai
+*.raw
+*.CR2
+*.CR3
+*.ARW
